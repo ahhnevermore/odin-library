@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="nav">
+        <p>The Library of Odin</p>
+        <button class="new-book">New+</button>
+      </div>
+      <div class="main">
+        <div class="books"></div>
+      </div>
+    </div>
+    <form id="new-book-form" action="" method="post" class="active">
+      <legend>Add a book</legend>
+      <label for="form-book-name">Title</label><br />
+      <input type="text" id="form-book-name" name="title" />
+
+      <label for="form-book-img">Upload An Image</label><br />
+      <input type="file" accept="image/*" id="form-book-img" name="img" />
+
+      <label for="form-book-author">Author</label><br />
+      <input type="text" id="form-book-author" name="author" />
+      <label for="form-book-pages">Pages</label><br />
+      <input type="number" id="form-book-pages" name="pages" />
+      <label for="form-book-blurb">Description</label><br />
+      <input type="text" id="form-book-blurb" name="blurb" />
+
+      <button type="submit" form="new-book-form">Submit</button>
+    </form>
+  </body>
+</html>
